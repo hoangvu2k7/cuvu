@@ -1,4 +1,4 @@
-# Lời Thanh
+# Voxtext
 
 Ứng dụng web chuyển văn bản thành giọng đọc đa ngôn ngữ, nghe thử và tải file MP3. Ứng dụng dùng Google Cloud Text-to-Speech để lấy danh sách ngôn ngữ/giọng hiện hành và tạo audio ở máy chủ.
 
@@ -29,7 +29,9 @@ public/
   index.html
   app.js
   styles.css
-  favicon.svg
+  logo.png
+  favicon.png
+  apple-touch-icon.png
 ```
 
 Không upload `.env` chứa API key. Dự án này cần máy chủ Node.js nên GitHub Pages không chạy được chức năng tạo MP3.
