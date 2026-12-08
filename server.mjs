@@ -146,9 +146,10 @@ export function createAppServer({ provider = createGoogleProvider({ apiKey: proc
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const port = Number(process.env.PORT || 4173);
+  const host = process.env.HOST || "0.0.0.0";
   const server = createAppServer();
-  server.listen(port, "127.0.0.1", () => {
-    process.stdout.write("Lời Thanh đang chạy tại http://127.0.0.1:" + port + "\n");
+  server.listen(port, host, () => {
+    process.stdout.write("Lời Thanh đang lắng nghe tại http://" + host + ":" + port + "\n");
     if (!process.env.GOOGLE_TTS_API_KEY) {
       process.stdout.write("Chưa có GOOGLE_TTS_API_KEY; xem README.md để cấu hình tạo audio.\n");
     }

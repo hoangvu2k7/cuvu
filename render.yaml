@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: loi-thanh-tts
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: GOOGLE_TTS_API_KEY
+        sync: false
