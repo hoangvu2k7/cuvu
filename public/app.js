@@ -216,7 +216,7 @@ function showAudio(blob, title) {
   const language = catalog.languages.find((item) => item.code === elements.language.value);
   const voice = currentVoice();
   elements.resultMeta.textContent = (language ? language.name : elements.language.value) + " · " + (voice ? voice.name : "");
-  elements.download.download = "loi-thanh-" + elements.language.value.toLowerCase() + ".mp3";
+  elements.download.download = "voxtext-" + elements.language.value.toLowerCase() + ".mp3";
   elements.emptyResult.hidden = true;
   elements.readyResult.hidden = false;
   elements.readyResult.querySelector("h2").innerHTML = title === "sample"

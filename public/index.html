@@ -5,19 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f5f3ee">
     <meta name="description" content="Chuyển văn bản thành giọng đọc đa ngôn ngữ và tải MP3 về máy.">
-    <title>Lời Thanh — Tạo giọng đọc</title>
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <meta name="application-name" content="Voxtext">
+    <title>Voxtext — Tạo giọng đọc</title>
+    <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
     <link rel="stylesheet" href="/styles.css">
     <script src="/app.js" defer></script>
   </head>
   <body>
     <div class="page-shell">
       <header class="topbar">
-        <a class="brand" href="/" aria-label="Lời Thanh, trang chủ">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 36 36" fill="none"><path d="M18 4v28M10 10v16M26 9v18M4 14v8M32 13v10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
-          </span>
-          <span>Lời Thanh</span>
+        <a class="brand" href="/" aria-label="Voxtext, trang chủ">
+          <img class="brand-mark" src="/logo.png" width="42" height="42" alt="" decoding="async">
+          <span>Voxtext</span>
         </a>
         <div class="topbar-note"><span class="status-dot"></span><span id="service-label">Đang kết nối dịch vụ</span></div>
       </header>
@@ -122,7 +122,7 @@
               <h2>Giọng đọc<br>của bạn đã xong.</h2>
               <p id="result-meta"></p>
               <audio id="audio-player" controls preload="metadata"></audio>
-              <a class="button button-download" id="download-link" href="#" download="loi-thanh.mp3">
+              <a class="button button-download" id="download-link" href="#" download="voxtext.mp3">
                 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 13.5V16h12v-2.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 Tải file MP3
               </a>
@@ -136,7 +136,7 @@
         </section>
 
         <footer class="page-footer">
-          <span>© 2026 Lời Thanh</span>
+          <span>© 2026 Voxtext</span>
           <span>Được tạo cho những câu chuyện đáng được lắng nghe.</span>
         </footer>
       </main>
