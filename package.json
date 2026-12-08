@@ -1,0 +1,15 @@
+{
+  "name": "loi-thanh-tts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ứng dụng web chuyển văn bản thành giọng đọc đa ngôn ngữ và tải MP3.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "dev": "node --watch src/server.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
